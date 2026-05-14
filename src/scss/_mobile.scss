@@ -1,0 +1,11 @@
+@media ( max-width: 600px ) {
+
+	.wp-block-post-template {
+		grid-template-columns: 1fr;
+	}
+
+	.wp-block-post-featured-image img {
+		filter: grayscale( 0.1 ) brightness( 0.98 );
+		transition: none;
+	}
+}
